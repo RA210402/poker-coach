@@ -1,0 +1,50 @@
+{
+ "topic": "pot-odds",
+ "title": "Pot odds and price",
+ "entries": [
+  {
+   "id": "po-calling-without-price",
+   "title": "Calling without the price",
+   "level": 1,
+   "when": { "all": ["mistake:Calling without the price"] },
+   "explanation": "The price of a call is what you pay ÷ (pot + what you pay). If your equity is below that, every call loses money on average, however good the hand looks or however close you are to hitting.",
+   "commonMistake": "Calling because the hand 'could win'. Every hand could win. The question is how often, compared with the price.",
+   "investingLesson": "A good asset at a bad price is a bad investment. Compare expected return with cost, every time.",
+   "lesson": "Work out the price first: call ÷ (pot + call). Then compare it with your equity.",
+   "rule": "Never buy a good story at a price that its probabilities don't support."
+  },
+  {
+   "id": "po-folding-too-much",
+   "title": "Folding when the price is right",
+   "level": 1,
+   "when": { "all": ["mistake:Folding too much"] },
+   "explanation": "When the bet is small relative to the pot, you need little equity to call. Folding there gives up money you were being offered. You don't need to be ahead; you need to win often enough for the price.",
+   "commonMistake": "Folding because you think you're behind, when the price only asks you to win one time in four or five.",
+   "investingLesson": "You don't need to be right most of the time. You need the payoff when right to outweigh the cost when wrong.",
+   "lesson": "Small bets need little equity to call. Being behind isn't a reason to fold.",
+   "rule": "Judge a bet by payoff × probability, not by whether you'll probably be right."
+  },
+  {
+   "id": "po-correct-call",
+   "title": "Price-driven call",
+   "level": 1,
+   "when": { "all": ["result:correct", "spot:facing-bet", "action:call"], "any": ["street:flop", "street:turn", "street:river"] },
+   "explanation": "Your equity cleared the price. That's the whole decision when there's no better raise. Whether you win this particular hand doesn't matter.",
+   "commonMistake": "Feeling the call was wrong after losing the hand. The result doesn't change the maths.",
+   "investingLesson": "Judge a decision by the information and odds at the time, not by how it turned out.",
+   "lesson": "A correct call that loses is still correct.",
+   "rule": "Review decisions on process, not outcomes."
+  },
+  {
+   "id": "po-river-bluffcatch",
+   "title": "River calls: the price against their bluffs",
+   "level": 2,
+   "when": { "all": ["street:river", "spot:facing-bet"] },
+   "explanation": "On the river your hand won't improve, so calling only beats bluffs and worse value bets. A pot-sized bet needs you to win 33%. Ask what share of their betting range is weaker than your hand.",
+   "commonMistake": "Calling because 'they could be bluffing' without asking how often this player bluffs.",
+   "investingLesson": "When nothing more will be revealed, the only question is whether the odds others are offering are mispriced.",
+   "lesson": "River call = price against how often they bluff here. Not a hunch.",
+   "rule": "Before taking the other side of a trade, estimate how often that counterparty is wrong."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "files": [
+  "bankroll.json",
+  "bet-sizing.json",
+  "biases.json",
+  "bluffing.json",
+  "general.json",
+  "outs-equity.json",
+  "position.json",
+  "pot-odds.json",
+  "ranges.json",
+  "starting-hands.json"
+ ]
+}

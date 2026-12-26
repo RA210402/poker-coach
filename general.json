@@ -1,0 +1,36 @@
+{
+ "topic": "general",
+ "title": "General",
+ "entries": [
+  {
+   "id": "gen-price-first",
+   "title": "Price first",
+   "level": 1,
+   "when": {
+    "all": [
+     "session:clean"
+    ]
+   },
+   "explanation": "Every decision follows the same order: what does it cost, what can I win, how often do I win? Hand strength is just one input to the third question.",
+   "commonMistake": "Thinking about your own hand first and the price last.",
+   "investingLesson": "Cost, payoff, probability: in that order, every time.",
+   "lesson": "Before any call, say the price out loud: X to win Y needs Z%.",
+   "rule": "Price → payoff → probability. Then decide."
+  },
+  {
+   "id": "gen-timeout",
+   "title": "Decide within your time",
+   "level": 1,
+   "when": {
+    "all": [
+     "state:timeout"
+    ]
+   },
+   "explanation": "If time runs out, the app folds or checks for you. Under time pressure, keep a simple routine: price, range, equity, action.",
+   "commonMistake": "Freezing, then acting on whatever came to mind last.",
+   "investingLesson": "Have a pre-written checklist for decisions made under pressure.",
+   "lesson": "Use the same four-step routine every time: price, range, equity, action.",
+   "rule": "Write the checklist before the pressure arrives."
+  }
+ ]
+}

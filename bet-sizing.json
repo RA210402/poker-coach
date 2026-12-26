@@ -1,0 +1,39 @@
+{
+ "topic": "bet-sizing",
+ "title": "Bet sizing",
+ "entries": [
+  {
+   "id": "bs-too-small",
+   "title": "Value bets too small",
+   "level": 1,
+   "when": { "all": ["mistake:Bet sizing"] },
+   "explanation": "When worse hands will call, a bigger bet wins more. Loose and passive players call almost as often against 75% of the pot as against 33%. Small bets leave money behind.",
+   "commonMistake": "Betting small with strong hands 'so they call'. They'd have called a bigger bet too.",
+   "investingLesson": "When you have a measured edge, size the position to the edge, not to your comfort.",
+   "lesson": "With a strong hand against callers, bet bigger: 2/3 to a full pot.",
+   "rule": "Size positions by the edge you've measured, not by how nervous you feel."
+  },
+  {
+   "id": "bs-passive-strong",
+   "title": "Checking strong hands",
+   "level": 1,
+   "when": { "all": ["mistake:Too passive with a strong hand"] },
+   "explanation": "Strong hands make money when chips go in. Checking or just calling lets weaker hands see free cards and keeps the pot small exactly when you want it big.",
+   "commonMistake": "Slow-playing because you're afraid to scare them off. Most opponents call bets with worse hands far more than they bluff into you.",
+   "investingLesson": "Under-investing in your best ideas is as costly as over-investing in your worst.",
+   "lesson": "Bet your strong hands. Slow-playing is the exception, not the rule.",
+   "rule": "Put the most capital behind the ideas with the strongest measured edge."
+  },
+  {
+   "id": "bs-overplay",
+   "title": "Overplaying medium hands",
+   "level": 2,
+   "when": { "all": ["mistake:Overplaying the hand"] },
+   "explanation": "Betting big with a medium hand folds out the worse hands and gets called by better ones. You end up building a pot you lose.",
+   "commonMistake": "Raising one pair for 'information' or 'protection', then facing a re-raise.",
+   "investingLesson": "Conviction should come from your edge. Don't scale up something you're only moderately sure of.",
+   "lesson": "Medium hands want small pots: check, call, or bet small.",
+   "rule": "Don't size a medium-conviction idea like a high-conviction one."
+  }
+ ]
+}

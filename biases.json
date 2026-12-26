@@ -1,0 +1,61 @@
+{
+ "topic": "biases",
+ "title": "Biases",
+ "entries": [
+  {
+   "id": "bi-sunk-cost",
+   "title": "Sunk cost",
+   "level": 1,
+   "when": { "all": ["reason:invested"] },
+   "explanation": "Chips you put in earlier now belong to the pot. Only the next decision is yours: is the next call worth it at this price? A large pot does lower the price, but that's already in the pot-odds figure.",
+   "commonMistake": "Calling because 'I've put so much in already'.",
+   "investingLesson": "What you paid for a holding is irrelevant to whether to keep it. Only future value against today's price matters.",
+   "lesson": "Ignore what you've already put in. Price only the next call.",
+   "rule": "Your purchase price is not information about the future. Decide from today's price."
+  },
+  {
+   "id": "bi-tilt",
+   "title": "Chasing losses",
+   "level": 1,
+   "when": { "any": ["reason:tilt", "state:after-big-loss"] },
+   "explanation": "After a big loss most players widen their ranges and call more, trying to get even. The cards don't know you lost. The tracker compares your decision score after big losses with your normal score.",
+   "commonMistake": "Playing more hands and calling more to 'win it back'.",
+   "investingLesson": "Revenge trading after a drawdown is the classic way to turn a loss into a disaster.",
+   "lesson": "After a big loss, play tighter for the next ten hands or take a break.",
+   "rule": "After a loss, cut your size. Don't raise it."
+  },
+  {
+   "id": "bi-overconfidence",
+   "title": "Overconfidence",
+   "level": 2,
+   "when": { "all": ["confidence:overconfident"] },
+   "explanation": "You said you were very sure, and you were wrong. If that keeps happening, your 'sure' isn't calibrated. The tracker compares how sure you feel with how often you're right.",
+   "commonMistake": "Feeling 90% certain about decisions that turn out right only about 60% of the time.",
+   "investingLesson": "Calibration is a skill: track your confidence against outcomes, and shrink positions where your certainty has no record behind it.",
+   "lesson": "When you feel certain, check the maths anyway.",
+   "rule": "Only trust confidence that your track record backs up."
+  },
+  {
+   "id": "bi-gut",
+   "title": "Gut feelings",
+   "level": 1,
+   "when": { "all": ["reason:gut"] },
+   "explanation": "Experienced players' instincts compress thousands of hands of feedback. Without that history, a gut feeling is mostly mood and recent results.",
+   "commonMistake": "Overriding a clear price calculation with a feeling.",
+   "investingLesson": "Intuition is only reliable where you've had many quick, honest feedback cycles. Most investing gives you neither.",
+   "lesson": "When your gut and the maths disagree, follow the maths and note what your gut said.",
+   "rule": "Write down why before acting on a hunch."
+  },
+  {
+   "id": "bi-results",
+   "title": "Results aren't decisions",
+   "level": 1,
+   "when": { "all": ["result:correct"], "any": ["action:fold", "action:call"] },
+   "explanation": "The coach judges you only on what you could know at the time: your cards, the board, the betting and the price. The cards they really held, and how the hand ended, aren't part of it.",
+   "commonMistake": "Changing a sound strategy because it lost a few hands.",
+   "investingLesson": "A good decision can lose money and a bad one can make it. Separate them, or you'll learn the wrong lessons.",
+   "lesson": "Grade decisions, not results.",
+   "rule": "Never learn a lesson from a single outcome."
+  }
+ ]
+}

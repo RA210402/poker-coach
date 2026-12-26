@@ -1,0 +1,28 @@
+{
+ "topic": "bankroll",
+ "title": "Bankroll and variance",
+ "entries": [
+  {
+   "id": "br-variance",
+   "title": "Results swing; decisions don't",
+   "level": 1,
+   "when": { "all": ["session:clean"] },
+   "explanation": "Even a correct decision loses often: calling with 40% equity loses six times in ten. Over a few hundred hands luck dominates the chip count. Over thousands, decisions do. That's why your decision score is kept separate from chips.",
+   "commonMistake": "Judging a session by its chip result.",
+   "investingLesson": "Short-term returns are mostly noise. Evaluate your process over many decisions.",
+   "lesson": "A good session is one with good decisions, whatever the chips did.",
+   "rule": "Measure your process; don't let short-term returns grade it."
+  },
+  {
+   "id": "br-sizing",
+   "title": "Never risk what you can't afford to lose",
+   "level": 2,
+   "when": { "all": ["state:after-big-loss"] },
+   "explanation": "Professionals keep 20–40 buy-ins for their stake so that normal swings can't ruin them. Variance is guaranteed. Ruin is optional.",
+   "commonMistake": "Moving up in stakes, or doubling bet sizes, to win back a loss quickly.",
+   "investingLesson": "Position sizing is what keeps you in the game long enough for an edge to show up.",
+   "lesson": "Losses are normal. Changing your bet size because of them is not.",
+   "rule": "Size every position so that being wrong can't knock you out."
+  }
+ ]
+}

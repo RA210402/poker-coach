@@ -1,0 +1,16 @@
+{
+  "name": "Hold'em Coach",
+  "short_name": "Hold'em Coach",
+  "description": "Texas Hold'em trainer with a maths coach and decision tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F1714",
+  "theme_color": "#0F1714",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "topic": "outs-equity",
+ "title": "Outs and equity",
+ "entries": [
+  {
+   "id": "oe-overestimate-draw",
+   "title": "Draws are weaker than they feel",
+   "level": 1,
+   "when": { "all": ["estimate:overestimate"], "any": ["hand:flush-draw", "hand:straight-draw"] },
+   "explanation": "A flush draw has 9 outs: about 35% with two cards to come and only about 20% with one. An open-ended straight draw has 8 outs: about 31% and 17%. Quick rule: outs × 4 on the flop, outs × 2 on the turn.",
+   "commonMistake": "Treating a draw as a coin flip. On the turn, a flush draw misses four times out of five.",
+   "investingLesson": "Upside scenarios feel more likely than they are. Count the cases, then price them.",
+   "lesson": "Outs × 2 on the turn, × 4 on the flop. A flush draw on the turn is about 20%.",
+   "rule": "Write down the probability of the upside before you let it justify a price."
+  },
+  {
+   "id": "oe-overestimate-general",
+   "title": "You rated your hand too high",
+   "level": 1,
+   "when": { "all": ["estimate:overestimate"] },
+   "explanation": "Your equity depends on what they hold, not on how good your hand looks. When a tight player bets, their range is strong, and your 'good' hand may be behind most of it.",
+   "commonMistake": "Rating your hand against random cards instead of against the hands this opponent plays this way.",
+   "investingLesson": "The value of your position depends on who's on the other side. Ask who's selling to you and why.",
+   "lesson": "Estimate equity against their range, not against random cards.",
+   "rule": "Ask why the other side is willing to trade with you at this price."
+  },
+  {
+   "id": "oe-underestimate",
+   "title": "You rated your hand too low",
+   "level": 1,
+   "when": { "all": ["estimate:underestimate"] },
+   "explanation": "Aggressive and loose players bet and call with many weak hands, so your medium hand often has more equity than it feels like.",
+   "commonMistake": "Folding medium hands to aggressive players because a bet 'means strength'. From them it often doesn't.",
+   "investingLesson": "Fear inflates the probability of losses. Recalculate before selling into a panic.",
+   "lesson": "Against wide ranges, medium hands are worth more than they feel.",
+   "rule": "When you feel fear, recalculate; don't react."
+  },
+  {
+   "id": "oe-combo-draw",
+   "title": "Combo draws are strong",
+   "level": 2,
+   "when": { "all": ["hand:combo-draw"] },
+   "explanation": "A flush draw plus a straight draw can have 12–15 outs. On the flop that's often 45–55% equity, ahead of a single pair. Betting or raising is usually best: fold equity plus real equity.",
+   "commonMistake": "Just calling with a big draw and letting the opponent control the pot size.",
+   "investingLesson": "When the odds really favour you, size up. Being timid with a real edge costs money too.",
+   "lesson": "Big draws (12+ outs) are often favourites. Play them aggressively.",
+   "rule": "When your edge is large and measured, don't under-size it."
+  }
+ ]
+}

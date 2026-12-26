@@ -1,0 +1,61 @@
+{
+ "topic": "starting-hands",
+ "title": "Starting hands by position",
+ "entries": [
+  {
+   "id": "sh-early-discipline",
+   "title": "Early position needs strong hands",
+   "level": 1,
+   "when": { "all": ["street:preflop", "mistake:Preflop: too loose"], "any": ["pos:UTG", "pos:HJ"] },
+   "explanation": "From UTG and HJ, four or five players act after you, and any of them can hold a big hand. You'll also play the rest of the hand out of position. So open only about the top 15–19% of hands from there.",
+   "commonMistake": "Opening hands like KTo, A9o or small suited connectors from early position because they 'look playable'. They win small pots and lose big ones.",
+   "investingLesson": "The more unknowns are left to resolve against you, the higher the bar a position must clear before you take it.",
+   "lesson": "Fold more from early position. It costs nothing, and your later spots are better.",
+   "rule": "Raise the bar for any investment when many things can still go wrong after you commit."
+  },
+  {
+   "id": "sh-late-steal",
+   "title": "Late position: open wider",
+   "level": 1,
+   "when": { "all": ["street:preflop", "mistake:Preflop: too tight"], "any": ["pos:CO", "pos:BTN", "pos:SB"] },
+   "explanation": "On the button only the blinds remain, and they must play out of position against you. Raising roughly 45% of hands there makes money: the blinds fold often, and when they don't you have position.",
+   "commonMistake": "Folding hands like K8s, Q9o or 65s on the button. That gives up free money and position.",
+   "investingLesson": "Edge comes from where you sit as well as what you hold. A small advantage you can repeat many times, at low risk, is worth taking.",
+   "lesson": "Open much wider on the button and cutoff than in early position.",
+   "rule": "When structure favours you, take the small repeated edge; don't wait for a perfect opportunity."
+  },
+  {
+   "id": "sh-no-limp",
+   "title": "Raise or fold; don't limp",
+   "level": 1,
+   "when": { "all": ["street:preflop", "spot:unopened"], "any": ["mistake:Preflop: wrong action"] },
+   "explanation": "Raising first gives you two ways to win: everyone folds, or you play a bigger pot with the initiative. Limping gives up both, and invites the big blind and everyone behind into a pot you can't control.",
+   "commonMistake": "Limping with medium hands 'to see a cheap flop'. It's rarely cheap, because someone raises behind you.",
+   "investingLesson": "Half-committing gives you the downside of the position without the upside. Either act with conviction or stay out.",
+   "lesson": "If a hand is worth playing first in, it's worth raising.",
+   "rule": "Size positions by conviction. A token stake in a thesis you won't defend is just a cost."
+  },
+  {
+   "id": "sh-facing-raise",
+   "title": "Facing a raise: tighten up",
+   "level": 2,
+   "when": { "all": ["street:preflop", "spot:facing-raise"], "any": ["mistake:Preflop: too loose", "mistake:Preflop: wrong action"] },
+   "explanation": "A raise tells you the raiser's range is stronger than average. Calling with hands that do well against random hands, such as KJo or A9o, often leaves you dominated by AK, AQ or KQ. Re-raise your best hands and call with hands that play well after the flop, such as pairs and suited connectors. Fold the rest.",
+   "commonMistake": "Calling raises with offsuit 'big cards' that are dominated by the hands that raise.",
+   "investingLesson": "When a better-informed party has already committed money, the price you'd pay to join already reflects their information.",
+   "lesson": "Against a raise, hands that are dominated lose the most. Fold them.",
+   "rule": "When smart money has already moved, ask what they know before you follow."
+  },
+  {
+   "id": "sh-bb-defence",
+   "title": "The big blind defends wider",
+   "level": 2,
+   "when": { "all": ["street:preflop", "pos:BB", "spot:facing-raise"], "any": ["mistake:Preflop: too tight"] },
+   "explanation": "You already have 1 BB in the pot, so calling a 2.5 BB raise costs 1.5 BB to win about 4.5 BB. You need only about 25% equity, and most hands have that.",
+   "commonMistake": "Folding the big blind to small steals because your hand 'isn't good'. Good enough is relative to the price.",
+   "investingLesson": "Judge each new decision at its marginal price, not by its absolute quality.",
+   "lesson": "In the big blind, the discount lets you defend many more hands against small raises.",
+   "rule": "Evaluate the next unit of risk at its own price, not the average price you've paid."
+  }
+ ]
+}

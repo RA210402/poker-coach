@@ -1,0 +1,94 @@
+{
+ "topic": "ranges",
+ "title": "Thinking in ranges",
+ "entries": [
+  {
+   "id": "rg-tight-bet",
+   "title": "A tight player's bet means strength",
+   "level": 1,
+   "when": {
+    "all": [
+     "aggressor:tight",
+     "spot:facing-bet"
+    ],
+    "any": [
+     "result:mistake",
+     "reason:bluff"
+    ]
+   },
+   "explanation": "Tight players play few hands and bet mostly when they're strong. When they bet, their range is concentrated in good hands, with only a few bluffs.",
+   "commonMistake": "Calling a tight player 'to keep them honest'. They are honest.",
+   "investingLesson": "Weight a signal by its source. A cautious insider buying says more than a noisy one.",
+   "lesson": "Respect bets from tight players; call them down only with strong hands.",
+   "rule": "Weight information by the reliability of whoever is sending it."
+  },
+  {
+   "id": "rg-loose-calls",
+   "title": "Don't bluff loose players",
+   "level": 1,
+   "when": {
+    "all": [
+     "villain:loose"
+    ],
+    "any": [
+     "mistake:Bluffing into calls"
+    ]
+   },
+   "explanation": "Loose players call with a wide range and rarely fold. Bluffs lose; value bets with medium-strong hands win.",
+   "commonMistake": "Trying to bluff someone who has already shown they call too much.",
+   "investingLesson": "Don't use a strategy that needs the other side to act rationally if they've shown they won't.",
+   "lesson": "Against callers: bet your good hands bigger, and stop bluffing.",
+   "rule": "Fit the strategy to how the market behaves, not to how it should behave."
+  },
+  {
+   "id": "rg-aggressive-wide",
+   "title": "Aggressive players bet wide",
+   "level": 2,
+   "when": {
+    "all": [
+     "aggressor:aggressive",
+     "spot:facing-bet"
+    ]
+   },
+   "explanation": "Aggressive players bet and raise with many bluffs and semi-bluffs. Their betting range is wide, so medium-strength hands gain value as bluff catchers.",
+   "commonMistake": "Folding too often to aggressive players, which is exactly what makes their aggression profitable.",
+   "investingLesson": "Loud signals from a noisy source carry little information. Don't let volume move your price.",
+   "lesson": "Call wider against aggressive players; let them bluff into you.",
+   "rule": "Discount loud signals that come from habitually loud sources."
+  },
+  {
+   "id": "rg-passive-raise",
+   "title": "A passive player who raises is strong",
+   "level": 2,
+   "when": {
+    "all": [
+     "aggressor:passive",
+     "spot:facing-bet"
+    ]
+   },
+   "explanation": "Passive players mostly check and call. When one bets or raises, it's usually a very strong hand. Their bluff share is tiny.",
+   "commonMistake": "Paying off a passive player's rare bet or raise with one pair.",
+   "investingLesson": "A rare action from a normally quiet source is high information. Update hard.",
+   "lesson": "When a passive player suddenly bets big, believe them.",
+   "rule": "Unusual behaviour from a usually steady source is a strong signal."
+  },
+  {
+   "id": "rg-multiway",
+   "title": "Multiway pots need stronger hands",
+   "level": 2,
+   "when": {
+    "all": [
+     "multiway"
+    ],
+    "any": [
+     "result:mistake"
+    ]
+   },
+   "explanation": "With several opponents, someone is more likely to have a strong hand, and bluffs work less often because everyone has to fold.",
+   "commonMistake": "Playing one pair or a bluff in a multiway pot as if heads-up.",
+   "investingLesson": "With more parties involved, the chance that one of them knows something you don't goes up.",
+   "lesson": "In multiway pots, value-bet tighter and bluff much less.",
+   "rule": "The more counterparties, the higher the chance one is better informed."
+  }
+ ]
+}

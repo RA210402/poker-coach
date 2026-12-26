@@ -1,0 +1,39 @@
+{
+ "topic": "bluffing",
+ "title": "Bluffing",
+ "entries": [
+  {
+   "id": "bl-into-calls",
+   "title": "A bluff needs folds",
+   "level": 1,
+   "when": { "all": ["mistake:Bluffing into calls"] },
+   "explanation": "A bet of B into a pot of P needs folds B ÷ (P + B) of the time to break even: a half-pot bet needs 33%, a pot-sized bet 50%. If this opponent and range don't fold that often, the bluff loses money.",
+   "commonMistake": "Bluffing because you 'have nothing' rather than because this player folds often enough.",
+   "investingLesson": "A strategy that works only if the other side gives up needs evidence that they will give up.",
+   "lesson": "Bluff only when the fold rate you need is realistic for this player.",
+   "rule": "If your plan needs someone else to capitulate, check that they actually do."
+  },
+  {
+   "id": "bl-bluff-reason",
+   "title": "'They might be bluffing'",
+   "level": 1,
+   "when": { "all": ["reason:bluff"] },
+   "explanation": "Everyone might be bluffing. What matters is how often this player bluffs in this spot, compared with the price you're getting. The coach shows the share of their assumed range that is weak.",
+   "commonMistake": "Calling because a bluff is possible, without estimating how likely it is.",
+   "investingLesson": "'It could go up' is not a thesis. Put a probability on it.",
+   "lesson": "Replace 'could be bluffing' with 'bluffs X% here, and I need Y%'.",
+   "rule": "Turn every 'could' into a probability before acting on it."
+  },
+  {
+   "id": "bl-semibluff",
+   "title": "Semi-bluff with real draws",
+   "level": 2,
+   "when": { "all": ["action:aggressive"], "any": ["hand:flush-draw", "hand:straight-draw", "hand:combo-draw"] },
+   "explanation": "Betting a draw wins two ways: they fold now, or you hit later. That's why semi-bluffs beat pure bluffs: even when called you still have equity.",
+   "commonMistake": "Bluffing with hands that have no outs, while checking big draws that would make good semi-bluffs.",
+   "investingLesson": "Prefer bets that still have value when the main thesis fails.",
+   "lesson": "Bluff with draws, not with air.",
+   "rule": "Prefer positions with a second way to win."
+  }
+ ]
+}

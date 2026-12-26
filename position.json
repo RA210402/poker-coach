@@ -1,0 +1,28 @@
+{
+ "topic": "position",
+ "title": "Position",
+ "entries": [
+  {
+   "id": "pos-oop-calls",
+   "title": "Calling out of position costs more",
+   "level": 2,
+   "when": { "all": ["position:out", "spot:facing-bet", "result:mistake"] },
+   "explanation": "Acting first on later streets means you decide with less information, so you realise less of your equity. The same price is worse out of position than in position.",
+   "commonMistake": "Treating a call out of position as worth the same as the same call in position.",
+   "investingLesson": "Acting after others gives you their information for free. Value the right to wait.",
+   "lesson": "Out of position, tighten your calls: you won't realise all your equity.",
+   "rule": "The option to wait and see has real value. Don't give it away cheaply."
+  },
+  {
+   "id": "pos-ip-advantage",
+   "title": "Use position",
+   "level": 1,
+   "when": { "all": ["position:in", "result:correct"] },
+   "explanation": "In position you see what the opponent does before you act. You can take free cards, control the pot, and bluff when they show weakness.",
+   "commonMistake": "Ignoring position and playing every hand the same way wherever you sit.",
+   "investingLesson": "Information timing is an edge. Acting later with more data beats acting earlier with less.",
+   "lesson": "Play more hands in position and fewer out of position.",
+   "rule": "Prefer decisions you can make after others have shown their hand."
+  }
+ ]
+}
